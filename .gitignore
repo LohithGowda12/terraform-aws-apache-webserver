@@ -1,0 +1,13 @@
+# Terraform generated files
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfplan
+
+# Sensitive files
+*.pem
+*.tfvars
+*.tfvars.json
+
+# Logs
+crash.log
